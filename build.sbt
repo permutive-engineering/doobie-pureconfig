@@ -1,5 +1,5 @@
 ThisBuild / scalaVersion           := "2.13.18"
-ThisBuild / crossScalaVersions     := Seq("2.13.18", "3.3.9")
+ThisBuild / crossScalaVersions     := Seq("2.13.18", "3.9.0")
 ThisBuild / organization           := "com.permutive"
 ThisBuild / versionPolicyIntention := Compatibility.BinaryAndSourceCompatible
 
@@ -21,6 +21,6 @@ lazy val `doobie-pureconfig` = module
 // Dependencies //
 //////////////////
 
-def `pureconfig-generic-scala3` = "com.github.pureconfig" %% "pureconfig-generic-scala3" % "0.17.11"
+def `pureconfig-generic-scala3` = "com.github.pureconfig" %% "pureconfig-generic-scala3" % "0.17.12"
 
-def `pureconfig-generic` = "com.github.pureconfig" %% "pureconfig-generic" % "0.17.11"
+def `pureconfig-generic` = "com.github.pureconfig" %% "pureconfig-generic" % "0.17.12"
